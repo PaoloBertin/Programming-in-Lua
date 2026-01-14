@@ -1,0 +1,21 @@
+
+# File compilati Lua
+*.luac
+
+# Backup e file temporanei
+*.bak
+*.tmp
+*.swp
+
+# Cartelle di build (se presenti)
+build/
+dist/
+
+# Configurazioni locali di VS Code
+.vscode/
+
+# File di log
+*.log
+
+# Dipendenze (se usi LuaRocks)
+luarocks/
